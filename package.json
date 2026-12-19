@@ -1,0 +1,12 @@
+{
+  "name": "pinweave",
+  "version": "0.1.0",
+  "description": "Offline connector, harness and firmware review for JLCEDA Pro folder projects",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.0.0" },
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  }
+}
