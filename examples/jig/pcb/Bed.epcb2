@@ -1,0 +1,34 @@
+{"type":"DOCHEAD","ticket":1}||{"docType":"PCB","uuid":"357a1eb213465100","version":"1"}|
+{"type":"META","ticket":2,"id":"META"}||{"title":"Bed","board":"77c18313e2067e8b","source":"","parent":""}|
+{"type":"NET","ticket":3,"id":"[\"NET\",\"REF_0\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":4,"id":"[\"NET\",\"CLK_SENSE\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":5,"id":"[\"NET\",\"IO_SENSE\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":6,"id":"[\"NET\",\"REF_V\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"COMPONENT","ticket":7,"id":"b6fba90904e9f8ab"}||{"partitionId":"","groupId":0,"layerId":1,"x":980,"y":480,"angle":0,"attrs":{"Unique ID":"J9"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":8,"id":"[\"PAD_NET\",\"b6fba90904e9f8ab\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"REF_0","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":9,"id":"[\"PAD_NET\",\"b6fba90904e9f8ab\",\"2\",\"e2\"]"}||{"partitionId":"","padNet":"CLK_SENSE","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":10,"id":"[\"PAD_NET\",\"b6fba90904e9f8ab\",\"3\",\"e3\"]"}||{"partitionId":"","padNet":"IO_SENSE","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":11,"id":"[\"PAD_NET\",\"b6fba90904e9f8ab\",\"4\",\"e4\"]"}||{"partitionId":"","padNet":"REF_V","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":12,"id":"b6fba90904e9f8ab-Designator"}||{"parentId":"b6fba90904e9f8ab","layerId":3,"key":"Designator","value":"J9","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":13,"id":"b6fba90904e9f8ab-Device"}||{"parentId":"b6fba90904e9f8ab","layerId":3,"key":"Device","value":"b9ce38f3229da564","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":14,"id":"b6fba90904e9f8ab-Footprint"}||{"parentId":"b6fba90904e9f8ab","layerId":3,"key":"Footprint","value":"daf8f85fa749c78b","keyVisible":false,"valueVisible":false}|
+{"type":"COMPONENT","ticket":15,"id":"a7dd69b10d360694"}||{"partitionId":"","groupId":0,"layerId":1,"x":100,"y":200,"angle":0,"attrs":{"Unique ID":"TP1"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":16,"id":"[\"PAD_NET\",\"a7dd69b10d360694\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"REF_0","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":17,"id":"a7dd69b10d360694-Designator"}||{"parentId":"a7dd69b10d360694","layerId":3,"key":"Designator","value":"TP1","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":18,"id":"a7dd69b10d360694-Device"}||{"parentId":"a7dd69b10d360694","layerId":3,"key":"Device","value":"4b9b02ce110ee21a","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":19,"id":"a7dd69b10d360694-Footprint"}||{"parentId":"a7dd69b10d360694","layerId":3,"key":"Footprint","value":"53820ad11934b917","keyVisible":false,"valueVisible":false}|
+{"type":"COMPONENT","ticket":20,"id":"c846b9da7f61c340"}||{"partitionId":"","groupId":0,"layerId":1,"x":100,"y":300,"angle":0,"attrs":{"Unique ID":"TP2"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":21,"id":"[\"PAD_NET\",\"c846b9da7f61c340\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"CLK_SENSE","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":22,"id":"c846b9da7f61c340-Designator"}||{"parentId":"c846b9da7f61c340","layerId":3,"key":"Designator","value":"TP2","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":23,"id":"c846b9da7f61c340-Device"}||{"parentId":"c846b9da7f61c340","layerId":3,"key":"Device","value":"4b9b02ce110ee21a","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":24,"id":"c846b9da7f61c340-Footprint"}||{"parentId":"c846b9da7f61c340","layerId":3,"key":"Footprint","value":"53820ad11934b917","keyVisible":false,"valueVisible":false}|
+{"type":"COMPONENT","ticket":25,"id":"ff469272158294b8"}||{"partitionId":"","groupId":0,"layerId":1,"x":100,"y":400,"angle":0,"attrs":{"Unique ID":"TP3"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":26,"id":"[\"PAD_NET\",\"ff469272158294b8\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"IO_SENSE","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":27,"id":"ff469272158294b8-Designator"}||{"parentId":"ff469272158294b8","layerId":3,"key":"Designator","value":"TP3","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":28,"id":"ff469272158294b8-Device"}||{"parentId":"ff469272158294b8","layerId":3,"key":"Device","value":"4b9b02ce110ee21a","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":29,"id":"ff469272158294b8-Footprint"}||{"parentId":"ff469272158294b8","layerId":3,"key":"Footprint","value":"53820ad11934b917","keyVisible":false,"valueVisible":false}|
+{"type":"COMPONENT","ticket":30,"id":"aa17eac350300e94"}||{"partitionId":"","groupId":0,"layerId":1,"x":100,"y":500,"angle":0,"attrs":{"Unique ID":"TP4"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":31,"id":"[\"PAD_NET\",\"aa17eac350300e94\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"REF_V","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":32,"id":"aa17eac350300e94-Designator"}||{"parentId":"aa17eac350300e94","layerId":3,"key":"Designator","value":"TP4","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":33,"id":"aa17eac350300e94-Device"}||{"parentId":"aa17eac350300e94","layerId":3,"key":"Device","value":"4b9b02ce110ee21a","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":34,"id":"aa17eac350300e94-Footprint"}||{"parentId":"aa17eac350300e94","layerId":3,"key":"Footprint","value":"53820ad11934b917","keyVisible":false,"valueVisible":false}|

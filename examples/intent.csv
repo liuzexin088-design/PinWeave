@@ -1,0 +1,7 @@
+wire,kind,left_endpoint,right_endpoint,left_signal,right_signal,lock_left,lock_right
+VDD,power,U1.24,U2.24,,,1,1
+TX,signal,U1.30,U2.31,USART1_TX,USART1_RX,,
+RX,signal,U1.31,U2.30,USART1_RX,USART1_TX,,
+WAKE,signal,U1.18,U2.18,GPIO_Output,GPIO_Input,,
+READY,signal,U1.19,U2.19,GPIO_Input,GPIO_Output,,
+GND,ground,U1.23,U2.23,,,6,6

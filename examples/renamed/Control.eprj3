@@ -1,0 +1,22 @@
+{
+  "name": "Control",
+  "format": "folder",
+  "pcb_count": 1,
+  "profile": {
+    "boards": {
+      "57e54988de764123": {
+        "uuid": "57e54988de764123",
+        "title": "Control",
+        "zIndex": 1
+      }
+    },
+    "pcbs": {
+      "2538490fa221792a": {
+        "uuid": "2538490fa221792a",
+        "title": "Control",
+        "board": "57e54988de764123",
+        "parent_uuid": ""
+      }
+    }
+  }
+}

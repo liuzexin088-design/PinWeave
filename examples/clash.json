@@ -1,0 +1,42 @@
+{
+  "format": "pinweave/1",
+  "title": "异常 · 两根线占用同一针",
+  "intent": "intent.csv",
+  "cable": "clash.csv",
+  "left": {
+    "project": "revA/Control.eprj3",
+    "pcb": "Control",
+    "connector": "J1",
+    "device": "d3483f5ba0f46963",
+    "bridges": [
+      [
+        "R1.1",
+        "R1.2"
+      ]
+    ],
+    "firmware": {
+      "ref": "U1",
+      "part": "STM32F103C8Tx",
+      "package": "LQFP48",
+      "device": "4199d26913a41dd4",
+      "footprint": "b73a91a4f8267c4b",
+      "map": "fw/pads.csv",
+      "ioc": "fw/control.ioc"
+    }
+  },
+  "right": {
+    "project": "panel/Panel.eprj3",
+    "pcb": "Panel",
+    "connector": "J2",
+    "device": "d3483f5ba0f46963",
+    "firmware": {
+      "ref": "U2",
+      "part": "STM32F103C8Tx",
+      "package": "LQFP48",
+      "device": "4199d26913a41dd4",
+      "footprint": "b73a91a4f8267c4b",
+      "map": "fw/pads.csv",
+      "ioc": "fw/panel.ioc"
+    }
+  }
+}

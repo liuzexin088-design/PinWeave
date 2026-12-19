@@ -1,0 +1,22 @@
+{
+  "name": "Bed",
+  "format": "folder",
+  "pcb_count": 1,
+  "profile": {
+    "boards": {
+      "77c18313e2067e8b": {
+        "uuid": "77c18313e2067e8b",
+        "title": "Bed",
+        "zIndex": 1
+      }
+    },
+    "pcbs": {
+      "357a1eb213465100": {
+        "uuid": "357a1eb213465100",
+        "title": "Bed",
+        "board": "77c18313e2067e8b",
+        "parent_uuid": ""
+      }
+    }
+  }
+}

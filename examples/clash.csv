@@ -1,0 +1,7 @@
+wire,left_pin,right_pin
+VDD,1,1
+TX,2,2
+RX,3,2
+WAKE,4,4
+READY,5,5
+GND,6,6

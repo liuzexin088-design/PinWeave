@@ -1,0 +1,28 @@
+{"type":"DOCHEAD","ticket":1}||{"docType":"PCB","uuid":"2cdfa0ed67defe6f","version":"1"}|
+{"type":"META","ticket":2,"id":"META"}||{"title":"Panel","board":"b3d6db5bdad30236","source":"","parent":""}|
+{"type":"NET","ticket":3,"id":"[\"NET\",\"V_PANEL\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":4,"id":"[\"NET\",\"IN_A\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":5,"id":"[\"NET\",\"OUT_A\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":6,"id":"[\"NET\",\"ARM\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":7,"id":"[\"NET\",\"DONE\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"NET","ticket":8,"id":"[\"NET\",\"GND_B\"]"}||{"netType":null,"specialColor":null,"retLine":true}|
+{"type":"COMPONENT","ticket":9,"id":"791945351a471d73"}||{"partitionId":"","groupId":0,"layerId":1,"x":980,"y":480,"angle":0,"attrs":{"Unique ID":"J2"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":10,"id":"[\"PAD_NET\",\"791945351a471d73\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"V_PANEL","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":11,"id":"[\"PAD_NET\",\"791945351a471d73\",\"2\",\"e2\"]"}||{"partitionId":"","padNet":"IN_A","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":12,"id":"[\"PAD_NET\",\"791945351a471d73\",\"3\",\"e3\"]"}||{"partitionId":"","padNet":"OUT_A","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":13,"id":"[\"PAD_NET\",\"791945351a471d73\",\"4\",\"e4\"]"}||{"partitionId":"","padNet":"ARM","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":14,"id":"[\"PAD_NET\",\"791945351a471d73\",\"5\",\"e5\"]"}||{"partitionId":"","padNet":"DONE","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":15,"id":"[\"PAD_NET\",\"791945351a471d73\",\"6\",\"e6\"]"}||{"partitionId":"","padNet":"GND_B","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":16,"id":"791945351a471d73-Designator"}||{"parentId":"791945351a471d73","layerId":3,"key":"Designator","value":"J2","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":17,"id":"791945351a471d73-Device"}||{"parentId":"791945351a471d73","layerId":3,"key":"Device","value":"d3483f5ba0f46963","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":18,"id":"791945351a471d73-Footprint"}||{"parentId":"791945351a471d73","layerId":3,"key":"Footprint","value":"c1df6a14793e8fc9","keyVisible":false,"valueVisible":false}|
+{"type":"COMPONENT","ticket":19,"id":"1c73f369ae5b954c"}||{"partitionId":"","groupId":0,"layerId":1,"x":500,"y":500,"angle":0,"attrs":{"Unique ID":"U2"},"locked":false,"zIndex":-1}|
+{"type":"PAD_NET","ticket":20,"id":"[\"PAD_NET\",\"1c73f369ae5b954c\",\"18\",\"e1\"]"}||{"partitionId":"","padNet":"ARM","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":21,"id":"[\"PAD_NET\",\"1c73f369ae5b954c\",\"19\",\"e2\"]"}||{"partitionId":"","padNet":"DONE","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":22,"id":"[\"PAD_NET\",\"1c73f369ae5b954c\",\"23\",\"e3\"]"}||{"partitionId":"","padNet":"GND_B","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":23,"id":"[\"PAD_NET\",\"1c73f369ae5b954c\",\"24\",\"e4\"]"}||{"partitionId":"","padNet":"V_PANEL","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":24,"id":"[\"PAD_NET\",\"1c73f369ae5b954c\",\"30\",\"e5\"]"}||{"partitionId":"","padNet":"OUT_A","padLen":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":25,"id":"[\"PAD_NET\",\"1c73f369ae5b954c\",\"31\",\"e6\"]"}||{"partitionId":"","padNet":"IN_A","padLen":null,"attrsMap":{}}|
+{"type":"ATTR","ticket":26,"id":"1c73f369ae5b954c-Designator"}||{"parentId":"1c73f369ae5b954c","layerId":3,"key":"Designator","value":"U2","keyVisible":false,"valueVisible":true}|
+{"type":"ATTR","ticket":27,"id":"1c73f369ae5b954c-Device"}||{"parentId":"1c73f369ae5b954c","layerId":3,"key":"Device","value":"4199d26913a41dd4","keyVisible":false,"valueVisible":false}|
+{"type":"ATTR","ticket":28,"id":"1c73f369ae5b954c-Footprint"}||{"parentId":"1c73f369ae5b954c","layerId":3,"key":"Footprint","value":"b73a91a4f8267c4b","keyVisible":false,"valueVisible":false}|

@@ -1,0 +1,22 @@
+{
+  "name": "Panel",
+  "format": "folder",
+  "pcb_count": 1,
+  "profile": {
+    "boards": {
+      "b3d6db5bdad30236": {
+        "uuid": "b3d6db5bdad30236",
+        "title": "Panel",
+        "zIndex": 1
+      }
+    },
+    "pcbs": {
+      "2cdfa0ed67defe6f": {
+        "uuid": "2cdfa0ed67defe6f",
+        "title": "Panel",
+        "board": "b3d6db5bdad30236",
+        "parent_uuid": ""
+      }
+    }
+  }
+}
